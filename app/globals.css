@@ -3,6 +3,10 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --radius: 0.5rem;
+  }
+
   html {
     font-feature-settings: "rlig" 1, "calt" 1;
     scroll-behavior: smooth;
