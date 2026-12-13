@@ -28,15 +28,15 @@ export function Hero() {
               isVisible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
             }`}
           >
-            Descubre las publicaciones
+            Descubrí las publicaciones
           </h1>
           <p
             className={`font-neue-machina text-base md:text-lg text-deep-black/70 leading-relaxed font-light max-w-2xl mb-16 transform transition-all duration-1000 delay-300 ${
               isVisible ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
             }`}
           >
-            Navega la producción académica del Instituto Provincial de Enseñanza Superior Florentino Ameghino desde sus
-            inicios hasta la actualidad. Descubre nuestros proyectos culturales que enriquecen el conocimiento institucional.
+            Navegá la producción académica del Instituto Provincial de Enseñanza Superior Florentino Ameghino desde sus
+            inicios hasta la actualidad. Descubrí nuestros proyectos culturales que enriquecen el conocimiento institucional.
           </p>
 
           {/* Enter button similar to museum */}

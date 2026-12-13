@@ -81,7 +81,7 @@ export function ChoiceCards() {
                     Revista
                   </h2>
                   <p className="font-neue-machina text-base text-deep-black/70 leading-relaxed font-light max-w-sm group-hover:text-deep-black transition-colors duration-500">
-                    Navega la producción académica institucional desde sus inicios hasta la actualidad
+                    Navegá la producción académica institucional desde sus inicios hasta la actualidad
                   </p>
                 </div>
 
@@ -169,7 +169,7 @@ export function ChoiceCards() {
                     Editorial
                   </h2>
                   <p className="font-neue-machina text-base text-deep-black/70 leading-relaxed font-light max-w-sm group-hover:text-deep-black transition-colors duration-500">
-                    Explora las publicaciones editoriales y contenido especializado de la institución
+                    Explorá las publicaciones editoriales y contenido especializado de la institución
                   </p>
                 </div>
 

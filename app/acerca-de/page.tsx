@@ -29,7 +29,7 @@ export default function AcercaDePage() {
               </p>
 
               <p className="font-neue-machina">
-                FA Publicaciones apuesta por una lectura rigurosa y dinámica, poniendo en diálogo saberes situados, perspectivas interdisciplinares y voces diversas que problematizan lo educativo desde enfoques contemporáneos.
+                FA Publicaciones apuesta por una lectura rigurosa y dinámica, poniendo en diálogo saberes situados, perspectivas interdisciplinarias y voces diversas que problematizan lo educativo desde enfoques contemporáneos.
               </p>
             </div>
           </div>
