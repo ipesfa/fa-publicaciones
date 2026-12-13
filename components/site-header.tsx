@@ -57,11 +57,6 @@ export function SiteHeader() {
                 Acerca de
               </Link>
             </li>
-            <li>
-              <span className={`font-neue-machina text-xs font-light tracking-[0.3em] uppercase ${
-                isScrolled ? "text-white/70" : "text-deep-black/60"
-              }`}>ES</span>
-            </li>
           </ul>
         </nav>
       </div>
