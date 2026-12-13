@@ -50,7 +50,7 @@ export function SiteHeader() {
             <li>
               <Link
                 href="/acerca-de"
-                className={`font-neue-machina text-xs font-light transition-all duration-300 tracking-[0.2em] uppercase hover:underline focus:outline-none focus:underline ${
+                className={`font-neue-machina text-xs font-light transition-all duration-300 tracking-[0.2em] uppercase hover:underline focus:outline-none focus-visible:underline ${
                   isScrolled ? "text-white/90 hover:text-white" : "text-deep-black/80 hover:text-deep-black"
                 }`}
               >

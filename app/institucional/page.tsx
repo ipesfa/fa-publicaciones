@@ -26,7 +26,7 @@ export default function InstitucionalPage() {
           <div className="pt-8">
             <Link 
               href="/"
-              className="font-sans text-sm font-medium text-institutional-blue hover:underline focus:underline focus:outline-none transition-all duration-200"
+              className="font-sans text-sm font-medium text-institutional-blue hover:underline focus-visible:underline focus:outline-none transition-all duration-200"
             >
               ← Volver al inicio
             </Link>
