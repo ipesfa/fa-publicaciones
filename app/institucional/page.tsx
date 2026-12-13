@@ -1,6 +1,15 @@
 import { SiteHeader } from '@/components/site-header'
 import { Footer } from '@/components/footer'
 import Link from 'next/link'
+import type { Metadata } from 'next'
+import { OPEN_GRAPH_BASE } from '@/lib/site'
+
+export const metadata: Metadata = {
+  title: 'Información institucional',
+  description: 'Información institucional de FA Publicaciones, IPES Florentino Ameghino.',
+  alternates: { canonical: '/institucional' },
+  openGraph: { ...OPEN_GRAPH_BASE, url: '/institucional' },
+}
 
 export default function InstitucionalPage() {
   return (

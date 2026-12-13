@@ -42,6 +42,7 @@ export function SiteHeader() {
 
         {/* Navigation */}
         <nav
+          aria-label="Navegación principal"
           className="opacity-0 animate-fade-in-right"
           style={{ animationDelay: "0.4s", animationFillMode: "forwards" }}
         >

@@ -1,6 +1,15 @@
 import { SiteHeader } from '@/components/site-header'
 import { Footer } from '@/components/footer'
 import Link from 'next/link'
+import type { Metadata } from 'next'
+import { OPEN_GRAPH_BASE } from '@/lib/site'
+
+export const metadata: Metadata = {
+  title: 'Acerca de',
+  description: 'Sello editorial académico del IPES Florentino Ameghino de Tierra del Fuego: artículos, ensayos, experiencias pedagógicas y libros en acceso abierto.',
+  alternates: { canonical: '/acerca-de' },
+  openGraph: { ...OPEN_GRAPH_BASE, url: '/acerca-de' },
+}
 
 export default function AcercaDePage() {
   return (
