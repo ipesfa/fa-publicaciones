@@ -52,7 +52,7 @@ export function Hero() {
                   block: 'start'
                 })
               }}
-              className="group inline-flex items-center px-8 py-4 border border-deep-black/30 rounded-full transition-all duration-300 hover:border-deep-black/60 hover:bg-deep-black/5 focus:outline-none focus-visible:ring-1 focus-visible:ring-deep-black/40"
+              className="group inline-flex items-center px-8 py-4 border border-deep-black/30 rounded-full transition-all duration-300 hover:border-deep-black/60 hover:bg-deep-black/5 outline-none focus-visible:ring-1 focus-visible:ring-deep-black/40"
             >
               <svg
                 className="w-4 h-4 text-deep-black/60 group-hover:text-deep-black transition-all duration-300 mr-3"

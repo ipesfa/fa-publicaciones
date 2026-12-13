@@ -46,7 +46,7 @@ export default function AcercaDePage() {
           <div className="text-center mt-16 animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
             <Link 
               href="/"
-              className="font-neue-machina text-sm tracking-[0.15em] uppercase text-deep-black/80 hover:text-deep-black hover:underline focus-visible:text-deep-black focus-visible:underline focus:outline-none transition-all duration-300 font-light"
+              className="font-neue-machina text-sm tracking-[0.15em] uppercase text-deep-black/80 hover:text-deep-black hover:underline focus-visible:text-deep-black focus-visible:underline outline-none transition-all duration-300 font-light"
             >
               ← Volver al inicio
             </Link>
