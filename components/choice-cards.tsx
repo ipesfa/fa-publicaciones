@@ -89,7 +89,7 @@ export function ChoiceCards() {
                 <div className="flex items-center justify-between">
                   <Link
                     href="https://farevista.ipesfa-ushuaia.edu.ar/"
-                    className="group/btn inline-flex items-center text-deep-black hover:text-deep-black transition-all duration-300 focus:outline-none"
+                    className="group/btn inline-flex items-center text-deep-black hover:text-deep-black transition-all duration-300 rounded-full focus:outline-none focus-visible:ring-1 focus-visible:ring-deep-black/40 focus-visible:ring-offset-8 focus-visible:ring-offset-transparent"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -179,7 +179,7 @@ export function ChoiceCards() {
                     href="https://faeditorial.ipesfa-ushuaia.edu.ar/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group/btn inline-flex items-center text-deep-black hover:text-deep-black transition-all duration-300 focus:outline-none"
+                    className="group/btn inline-flex items-center text-deep-black hover:text-deep-black transition-all duration-300 rounded-full focus:outline-none focus-visible:ring-1 focus-visible:ring-deep-black/40 focus-visible:ring-offset-8 focus-visible:ring-offset-transparent"
                   >
                     <span className="font-neue-machina text-sm tracking-[0.15em] uppercase font-light mr-4 group-hover/btn:mr-6 transition-all duration-300">
                       Explorar
